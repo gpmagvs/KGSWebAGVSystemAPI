@@ -34,6 +34,5 @@ namespace KGSWebAGVSystemAPI.Models
         public int? FromStationPortNo { get; set; }
         public int? ToStationPortNo { get; set; }
         public int? ExeVehiclePos { get; set; }
-        public int? CSTLayers { get; set; }
     }
 }
